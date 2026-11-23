@@ -70,3 +70,19 @@ html.lb-open{overflow:hidden;}
 #faq .mapcap i{color:var(--coral,#e85a3c);}
 #faq .drive{color:var(--coral-ink,#9a3a24);}
 #faq .notes-hint{text-align:center;margin:0 0 20px;font-size:15px;color:var(--muted,#6b5a4e);}
+
+/* First-time pitch above the application: one simple centered card */
+.pitch{max-width:720px;margin:0 auto 68px;padding:42px 40px 38px;border-radius:32px;text-align:center;color:#fff7e8;background:radial-gradient(circle at 8% 0%,rgba(244,182,63,.22),transparent 45%),linear-gradient(150deg,#3a1a12,#5a1f24 60%,#7a2a1a);box-shadow:0 30px 60px -28px rgba(58,26,18,.6);}
+.pitch .pill{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4);margin-bottom:16px;}
+.pitch h2{color:#fff;font-size:clamp(30px,3.6vw,44px);line-height:1.12;margin-bottom:14px;}
+.pitch h2::after{margin-left:auto;margin-right:auto;background-image:url(../../../img/yoga/lotus-divider-light.svg);}
+.pitch h2 em{color:#FFD27A;font-style:italic;}
+.pitch > p{color:rgba(255,247,232,.92);font-size:17.5px;line-height:1.6;margin:0 auto 24px;max-width:560px;}
+.pitch > p s{color:#FFD27A;text-decoration-thickness:2px;font-weight:700;}
+.ps-prices{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px;margin:0 auto 28px;}
+.psp{border-radius:20px;padding:16px 14px 14px;text-align:center;background:#fff6e3;border:1px solid rgba(232,135,30,.35);}
+.psp.feat{background:linear-gradient(135deg,var(--marigold,#F4B63F),var(--turmeric,#E8871E));border-color:transparent;}
+.psp small{display:block;font-size:13px;font-weight:600;letter-spacing:.03em;color:var(--muted,#6b5a4e);}
+.psp.feat small{color:rgba(58,26,18,.8);}
+.psp b{display:block;font:700 38px/1.1 var(--serif);color:var(--maroon,#6b1f2a);margin-top:6px;}
+@media (max-width:600px){.pitch{padding:32px 20px 30px;margin-bottom:50px;}.ps-prices{grid-template-columns:1fr;}}
