@@ -291,6 +291,21 @@
   .room .rph svg{position:absolute;width:70%;height:200%;opacity:.22;}
   .room .rph i{position:relative;filter:drop-shadow(0 6px 12px rgba(0,0,0,.2));}
   .room .rph small{position:absolute;left:14px;bottom:12px;font:500 12px var(--sans);background:rgba(0,0,0,.28);border-radius:999px;padding:4px 12px;}
+  .checks .fine a{color:#fff;text-decoration:underline;}
+  .consent a{color:inherit;text-decoration:underline;}
+  .terms{background:#fff;border-radius:14px;padding:12px 18px;margin:18px auto 0;max-width:560px;box-shadow:0 10px 24px -20px rgba(0,0,0,.35);scroll-margin-top:90px;}
+  .terms summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;}
+  .terms summary::-webkit-details-marker{display:none;}
+  .terms summary h3{margin:0;font-size:17px;}
+  .terms .hint{display:block;font-size:12px;color:var(--muted);}
+  .terms summary i{flex:none;font-size:12px;transition:transform .25s;color:#6B1F2A;}
+  .terms[open] summary i{transform:rotate(180deg);}
+  .terms[open] summary{margin-bottom:10px;}
+  .terms p{margin:0 0 10px;font-size:13px;color:var(--muted);}
+  .terms ol{margin:0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--muted);}
+  .terms li{margin-bottom:7px;}
+  .terms li b{color:#3a1f1f;}
+  .terms .sign{margin:14px 0 0;font-weight:600;}
   .room .rph .ill{position:absolute;inset:0;width:100%;height:100%;opacity:1;}
   .room .rph.r1{background:linear-gradient(135deg,var(--marigold),var(--coral));}
   .room .rph.r2{background:linear-gradient(135deg,var(--tulsi-2),#1B5E8C);}
@@ -563,7 +578,6 @@
           <p>Rishikesh is full of light, vegetarian sattvic cafés. We share group lunches at a restaurant, and your host and translator help you find nourishing choices every day.</p>
           <ul>
             <li><i class="fa-solid fa-circle"></i> Group lunch at a restaurant on most days</li>
-            <li><i class="fa-solid fa-circle"></i> A festive Holi thali on March 22</li>
             <li><i class="fa-solid fa-circle"></i> Meals are not included in the package price</li>
           </ul>
         </div>
@@ -839,9 +853,7 @@
       <div class="perks">
         <span class="perk" style="--c:#c6447e"><i class="fa-solid fa-people-group"></i> With the ashram community</span>
         <span class="perk" style="--c:#4fb3c9"><i class="fa-solid fa-leaf"></i> Organic herbal gulal</span>
-        <span class="perk" style="--c:var(--coral)"><i class="fa-solid fa-shirt"></i> White kurta, yours to keep</span>
         <span class="perk" style="--c:#2a7fc4"><i class="fa-solid fa-drum"></i> Live kirtan &amp; dhol</span>
-        <span class="perk" style="--c:var(--turmeric)"><i class="fa-solid fa-utensils"></i> Holi thali</span>
       </div>
     </div>
   </div>
@@ -992,7 +1004,8 @@
         <label class="fld"><span>Anything we should know? (optional)</span><textarea id="fNote" rows="3"></textarea></label>
 
         <input type="text" id="fWebsite" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="consent"><input type="checkbox" id="agree"> <span id="consentTxt"></span></label>
+        <label class="consent" style="margin-bottom:10px"><input type="checkbox" id="agree"> <span id="consentTxt"></span></label>
+        <label class="consent"><input type="checkbox" id="agreeRisk"> <span>I have read and accept the <a href="#liability">risk and liability terms</a>, I take part at my own risk, and I will sign the written waiver before I pay.</span></label>
         <button class="btn block" type="submit" id="submit" disabled><span id="payLbl">Book my 15-minute call</span> <span class="arr"><i class="fa-solid fa-arrow-right"></i></span></button>
         <div class="ok" id="ok" role="status"><i class="fa-solid fa-circle-check"></i> <strong>Thank you, your application was sent.</strong> We will contact you to book your 15-minute call, then send a secure payment link. No payment has been taken.</div>
         <div class="err" id="err" role="alert"><i class="fa-solid fa-triangle-exclamation"></i> <span>We could not send your application just now.</span> <a href="#" id="mailFallback">Send it by email instead</a></div>
@@ -1072,8 +1085,23 @@
         <div class="chk"><i class="fa-solid fa-calendar-check"></i><b>Flexibility</b>Weather or travel changes may adjust small parts of the schedule; we’ll keep you informed.</div>
         <div class="chk"><i class="fa-solid fa-hand-holding-heart"></i><b>Respect</b>Be mindful of the ashram, fellow guests and Holi consent: color-throwing is consensual.</div>
       </div>
-      <p class="fine">This is a plain-language summary, not a legal document. Every guest signs a full written waiver before departure.</p>
+      <p class="fine">This checklist is a summary. Please also read the <a href="#liability">risk and liability terms</a>.</p>
     </div>
+
+    <details class="terms" id="liability">
+      <summary><span><h3>Risk, responsibility &amp; liability</h3><span class="hint">Please read before you apply: you take part at your own risk.</span></span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+      <p>By applying and taking part, you agree to the following.</p>
+      <ol>
+        <li><b>You take part at your own risk.</b> Joining is your own choice. The retreat includes yoga, breathing and movement practices, bathing in the Ganga, the Holi celebration, walking on steps and uneven ground, local food and water, and road and international travel. These carry risks, including injury, illness, allergic reaction, drowning, loss of property and, in rare cases, death.</li>
+        <li><b>Your health is your responsibility.</b> Ask your doctor before you come, and tell us about any medical condition, injury, pregnancy, allergy or medication. You may skip any practice or activity. Nothing at the retreat is medical or psychological treatment.</li>
+        <li><b>Release of liability.</b> To the fullest extent permitted by law, the organizers (CVP Yoga, the retreat hosts, and their helpers and volunteers) are not liable for any injury, illness, death, loss, theft, damage, delay or expense connected with the retreat or your travel, and you release them from such claims. This does not limit any liability that the law does not allow to be limited, such as for gross negligence or intentional misconduct.</li>
+        <li><b>Independent providers.</b> Parmarth Niketan, Green Hotel, restaurants, drivers, airlines, invited teachers and other providers are independent. The organizers do not control them and are not responsible for what they do or fail to do.</li>
+        <li><b>Events beyond our control.</b> Weather, illness outbreaks, strikes, political events, natural disasters, travel restrictions or changes by the ashram may change the program. The organizers are not liable for losses these cause.</li>
+        <li><b>Insurance.</b> You are responsible for your own travel medical, evacuation, cancellation and property insurance. We strongly recommend all of them.</li>
+        <li><b>Conduct and belongings.</b> You are responsible for your belongings, and for following ashram rules and local law.</li>
+      </ol>
+      <p class="sign">Every guest also signs a full written waiver before paying the deposit.</p>
+    </details>
   </div>
 </section>
 
@@ -1243,13 +1271,14 @@
     $('consentTxt').textContent = pay==='full'
       ? 'I understand that after our call, I’ll pay in full; $500 per person of it is a non-refundable deposit, and the rest is refundable if I cancel more than 45 days before departure.'
       : 'I understand that after our call, a $500 deposit per person holds my spot and is non-refundable once paid, and the remaining balance is due 45 days before departure.';
-    $('submit').disabled = !$('agree').checked;
+    $('submit').disabled = !($('agree').checked && $('agreeRisk').checked);
   }
   document.querySelectorAll('#roomSeg button').forEach(b=>b.addEventListener('click',()=>{pkg=b.dataset.pkg;render();}));
   document.querySelectorAll('#paySeg button').forEach(b=>b.addEventListener('click',()=>{pay=b.dataset.pay;render();}));
   $('minus').addEventListener('click',()=>{spots=Math.max(1,spots-1);render();});
   $('plus').addEventListener('click',()=>{spots=Math.min(10,spots+1);render();});
   $('agree').addEventListener('change',render);
+  $('agreeRisk').addEventListener('change',render);
   // ---- Send the application to CVP by email (EmailJS, same account as the other forms) ----
   const MAIL_TO = atob('bWF2dW5ha3VAZ21haWwuY29t');
   // Applicant confirmation email: paste the EmailJS template ID here to switch it on (leave '' to keep it off).
@@ -1269,6 +1298,7 @@
       'Total: ' + money(total),
       'Wants to pay: ' + (pay==='full' ? 'In full, after the call (' + money(total) + ')' : 'Deposit, after the call (' + money(dep) + '), balance ' + money(total-dep) + ' due 45 days before departure'),
       'Agreed to the payment terms: yes',
+      'Accepted the risk and liability terms and will sign the written waiver before paying: yes, ' + new Date().toISOString(),
       '',
       'Notes: ' + ($('fNote').value.trim() || '(none)'),
       '',
@@ -1284,7 +1314,7 @@
     btn.disabled = true; lbl.textContent = 'Sending...';
     const fail = () => {
       $('mailFallback').href = 'mailto:' + MAIL_TO + '?subject=' + encodeURIComponent('Retreat application: Rishikesh & Holi 2027') + '&body=' + encodeURIComponent(msg);
-      $('err').classList.add('show'); lbl.textContent = old; btn.disabled = !$('agree').checked;
+      $('err').classList.add('show'); lbl.textContent = old; btn.disabled = !($('agree').checked && $('agreeRisk').checked);
     };
     if(typeof emailjs === 'undefined'){ fail(); return; }
     emailjs.send('service_sdhb5mi', 'template_kti6qzr', {
@@ -1393,6 +1423,13 @@ R('.mapframe.big',{distance:'30px', duration:850, ...E});
 R('#applyForm .card', {direction:'right', distance:'36px', duration:850, ...E});
 R('#applyForm .sum', {direction:'left', distance:'36px', duration:850, delay:150, ...E});
 R('.notes', {distance:'30px', duration:850, ...E});
+(function(){
+  const t = document.getElementById('liability'); if(!t) return;
+  const openIt = () => { t.open = true; };
+  document.addEventListener('click', e => { if(e.target.closest('a[href="#liability"]')) openIt(); });
+  addEventListener('hashchange', () => { if(location.hash === '#liability') openIt(); });
+  if(location.hash === '#liability') openIt();
+})();
 R('.checks h3, .checks .fine', {distance:'22px', duration:700, ...E});
 document.querySelectorAll('.chk').forEach((el, i) => R(el, {distance:'28px', duration:700, delay:i * 110, ...E}));
 }
